@@ -1,0 +1,211 @@
+{
+  "title": "Spanish Mid-Term Feud",
+  "teams": [
+    {
+      "name": "Team A",
+      "class": "one",
+      "members": [
+        {"name": "uno", "image": "/static/images/podcast-abstract-art.svg"},
+        {"name": "dos", "image": "/static/images/podcast-abstract-art.svg"},
+        {"name": "tres", "image": "/static/images/podcast-abstract-art.svg"},
+        {"name": "cuatro", "image": "/static/images/podcast-abstract-art.svg"}
+      ]
+    },
+    {
+      "name": "Team B",
+      "class": "two",
+      "members": [
+        {"name": "uno", "image": "/static/images/podcast-abstract-art.svg"},
+        {"name": "dos", "image": "/static/images/podcast-abstract-art.svg"},
+        {"name": "tres", "image": "/static/images/podcast-abstract-art.svg"},
+        {"name": "cuatro", "image": "/static/images/podcast-abstract-art.svg"}
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "title": "Round 1: Numbers",
+      "question": "Nombra un número en español entre 1 y 1.000.000.",
+      "responses": [
+        {"rank": 1, "answer": "uno", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "siete", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "veintitrés (23)", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "cuarenta y ocho (48)", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "cien (100)", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "doscientos cincuenta y seis (256)", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "mil (1.000)", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "doce mil quinientos (12.500)", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "doscientos cincuenta mil (250.000)", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "un millón (1.000.000)", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Round 2: Colors",
+      "question": "Nombra un color común en español.",
+      "responses": [
+        {"rank": 1, "answer": "rojo", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "azul", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "verde", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "amarillo", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "negro", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "blanco", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "naranja", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "morado", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "rosa", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "café / marrón", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Round 3: Days of the Week",
+      "question": "Nombra un día de la semana en español.",
+      "responses": [
+        {"rank": 1, "answer": "lunes", "points": 25, "score": "25"},
+        {"rank": 2, "answer": "martes", "points": 20, "score": "20"},
+        {"rank": 3, "answer": "miércoles", "points": 16, "score": "16"},
+        {"rank": 4, "answer": "jueves", "points": 13, "score": "13"},
+        {"rank": 5, "answer": "viernes", "points": 10, "score": "10"},
+        {"rank": 6, "answer": "sábado", "points": 9, "score": "9"},
+        {"rank": 7, "answer": "domingo", "points": 7, "score": "7"}
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Round 4: Months",
+      "question": "Nombra un mes del año en español.",
+      "responses": [
+        {"rank": 1, "answer": "enero", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "febrero", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "marzo", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "abril", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "mayo", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "junio", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "julio", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "agosto", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "septiembre", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "octubre", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Round 5: Fruits",
+      "question": "Nombra una fruta común en español.",
+      "responses": [
+        {"rank": 1, "answer": "manzana", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "plátano / banana", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "naranja", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "fresa", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "uva", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "sandía", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "pera", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "piña", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "limón", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "melón", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Round 6: Vegetables",
+      "question": "Nombra una verdura común en español.",
+      "responses": [
+        {"rank": 1, "answer": "zanahoria", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "lechuga", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "tomate", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "papa / patata", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "cebolla", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "brócoli", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "maíz", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "pepino", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "ajo", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "espinaca", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Round 7: Clothing",
+      "question": "Nombra una prenda de ropa en español.",
+      "responses": [
+        {"rank": 1, "answer": "camisa", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "pantalones", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "zapatos", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "camiseta", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "falda", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "vestido", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "chaqueta", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "calcetines", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "sombrero", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "abrigo", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Round 8: Common Verbs",
+      "question": "Nombra un verbo común en español.",
+      "responses": [
+        {"rank": 1, "answer": "ser", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "estar", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "tener", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "hacer", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "ir", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "decir", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "poder", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "ver", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "dar", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "saber", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Round 9: Common Nouns",
+      "question": "Nombra un sustantivo muy común en español.",
+      "responses": [
+        {"rank": 1, "answer": "persona", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "tiempo", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "año", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "día", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "cosa", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "hombre", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "mujer", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "vida", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "mano", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "parte", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Round 10: Family Members",
+      "question": "Nombra a un miembro de la familia en español.",
+      "responses": [
+        {"rank": 1, "answer": "madre", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "padre", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "hermano", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "hermana", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "abuela", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "abuelo", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "hijo", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "hija", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "tío", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "primo", "points": 2, "score": "2"}
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Round 11: Animals",
+      "question": "Nombra un animal común en español.",
+      "responses": [
+        {"rank": 1, "answer": "perro", "points": 24, "score": "24"},
+        {"rank": 2, "answer": "gato", "points": 18, "score": "18"},
+        {"rank": 3, "answer": "caballo", "points": 14, "score": "14"},
+        {"rank": 4, "answer": "vaca", "points": 11, "score": "11"},
+        {"rank": 5, "answer": "pájaro", "points": 9, "score": "9"},
+        {"rank": 6, "answer": "pez", "points": 7, "score": "7"},
+        {"rank": 7, "answer": "conejo", "points": 6, "score": "6"},
+        {"rank": 8, "answer": "gallina", "points": 5, "score": "5"},
+        {"rank": 9, "answer": "cerdo", "points": 4, "score": "4"},
+        {"rank": 10, "answer": "oveja", "points": 2, "score": "2"}
+      ]
+    }
+  ]
+}

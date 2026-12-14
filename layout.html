@@ -38,7 +38,13 @@
             {{end}}
 
             {{if eq .Round.Number 0}}
+            {{if eq .Game.Theme "spanish_primary"}}
+            <img src="/static/images/primary_cover.jpg" class="cover" />
+            {{else if eq .Game.Theme "spanish_mid_term"}}
+            <div class="spanish-cover">{{.Game.Title}}</div>
+            {{else}}
             <img src="/static/images/{{.Game.Theme}}-cover.jpg" class="cover" />
+            {{end}}
             {{else}}
             <h1>
                 {{range .Game.Teams}}

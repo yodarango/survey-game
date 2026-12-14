@@ -1,0 +1,69 @@
+body::before {
+  background-image: url("/static/images/podcast-abstract-art.svg");
+  opacity: 0.15;
+}
+
+.cover {
+  width: min(500px, 100%);
+  height: auto;
+}
+
+.team-score {
+  border: 3px solid #ef5350;
+}
+
+.team-score.active {
+  background-color: #ef5350;
+}
+
+.team-score .name {
+  border-bottom: 1px solid #ef5350;
+}
+
+.team-score.active .name {
+  border-bottom: 1px solid #101820;
+}
+
+.member img {
+  border: 3px solid #ef5350;
+}
+
+.member.active img {
+  filter: drop-shadow(0 0 30px #ef5350);
+}
+
+.board {
+  border: 5px solid #ef5350;
+}
+
+.front {
+  background-color: #176b8a;
+}
+
+.back {
+  background-color: #ffd54f;
+  color: #101820;
+}
+
+.back .answer,
+.back .score {
+  color: #101820;
+}
+
+.spanish-cover {
+  display: flex;
+  width: 500px;
+  height: 500px;
+  margin: 50px;
+  align-items: center;
+  justify-content: center;
+  border: 12px solid #ffd54f;
+  border-radius: 50%;
+  background: #176b8a;
+  color: #fff;
+  font-family: "Sana Sans", sans-serif;
+  font-size: 44px;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 3px 3px #101820;
+}
