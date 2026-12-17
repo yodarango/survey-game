@@ -2,6 +2,7 @@
 <html>
     <head>
         <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{{.Game.Title}}</title>
         <link rel="stylesheet" type="text/css" href="/static/shared.css" />
         <link
@@ -37,54 +38,73 @@
             </div>
             {{end}}
 
-            {{if eq .Round.Number 0}}
-            {{if eq .Game.Theme "spanish_primary"}}
-            <img src="/static/images/primary_cover.jpg" class="cover" />
-            {{else if eq .Game.Theme "spanish_mid_term"}}
-            <div class="spanish-cover">{{.Game.Title}}</div>
-            {{else}}
-            <img src="/static/images/{{.Game.Theme}}-cover.jpg" class="cover" />
-            {{end}}
-            {{else}}
-            <h1>
-                {{range .Game.Teams}}
-                <span class="team-score {{.Class}}" id="{{.Class}}"
-                    ><span class="name">{{.Name}}</span><br /><span
-                        class="count"
-                        >0</span
-                    ></span
-                >&nbsp; {{end}}
-            </h1>
-
-            <h3 class="question">{{.Round.Question}}</h3>
-            <div class="board">
-                {{range .Round.Responses}}
-                <div class="card" data-points="{{.Points}}">
-                    <div class="front">
-                        <span class="rank">{{.Rank}}</span>
-                    </div>
-                    <div class="back">
-                        <div class="answer">{{.Answer}}</div>
-                        <div class="score">{{.Score}}</div>
-                    </div>
+            <main class="game-content">
+                {{if ne .Round.Number 0}}
+                <div class="round-timer" role="timer" aria-live="off">
+                    Time: <span id="timer">30</span>s
                 </div>
                 {{end}}
-            </div>
-            {{end}}
 
-            {{if eq .Round.Number 0}}
-            <div class="helpful-buttons">
-                <a id="next" href="/{{.Next}}"><button>Let's Play!</button></a>
-            </div>
-            {{else}}
-            <h3>Round: {{.Round.Number}} Score: <span id="score">0</span></h3>
-            <div class="helpful-buttons">
-                <button id="points">Award Points</button>
-                {{if ne .Next 0}} &nbsp|&nbsp;
-                <a id="next" href="/{{.Next}}"><button>Next Round</button></a>
+                {{if eq .Round.Number 0}}
+                {{if eq .Game.Theme "spanish_primary"}}
+                <img src="/static/images/primary_cover.jpg" class="cover" />
+                {{else if eq .Game.Theme "spanish_mid_term"}}
+                <img src="/static/images/Titans%20Hero%20Faces%20the%20Storm%20Dragon.jpg" class="cover" />
+                {{else}}
+                <img src="/static/images/{{.Game.Theme}}-cover.jpg" class="cover" />
                 {{end}}
-            </div>
-            {{end}}
+                {{else}}
+                <h1>
+                    {{range .Game.Teams}}
+                    <span class="team-score {{.Class}}" id="{{.Class}}"
+                        ><span class="name">{{.Name}}</span><br /><span
+                            class="count"
+                            >0</span
+                        ></span
+                    >&nbsp; {{end}}
+                </h1>
+
+                <h3 class="question">{{.Round.Question}}</h3>
+                <div class="board">
+                    {{range .Round.Responses}}
+                    <div class="card" data-points="{{.Points}}">
+                        <div class="card-sizing" aria-hidden="true">
+                            <div class="answer">{{.Answer}}</div>
+                            <div class="score">{{.Score}}</div>
+                        </div>
+                        {{if .English}}
+                        <div class="card-sizing clue-sizing" aria-hidden="true">
+                            <span class="clue">{{.English}}</span>
+                        </div>
+                        {{end}}
+                        <div class="front">
+                            {{if .English}}<span class="clue">{{.English}}</span>{{else}}<span class="rank">{{.Rank}}</span>{{end}}
+                        </div>
+                        <div class="back">
+                            <div class="answer">{{.Answer}}</div>
+                            <div class="score">{{.Score}}</div>
+                        </div>
+                    </div>
+                    {{end}}
+                </div>
+                {{end}}
+
+                {{if eq .Round.Number 0}}
+                <div class="helpful-buttons">
+                    <a id="next" href="/{{.Next}}"><button>Let's Play!</button></a>
+                </div>
+                {{else}}
+                <h3>Round: {{.Round.Number}} Score: <span id="score">0</span></h3>
+                <div class="helpful-buttons">
+                    <button id="timer-start" type="button">Start Timer (S)</button>
+                    &nbsp;|&nbsp;
+                    <button id="points">Award Points</button>
+                    {{if ne .Next 0}} &nbsp|&nbsp;
+                    <a id="next" href="/{{.Next}}"><button>Next Round</button></a>
+                    {{end}}
+                </div>
+                {{end}}
+            </main>
         </div>
         <audio id="right" src="/static/sounds/right.wav"></audio>
         <audio id="wrong" src="/static/sounds/wrong.wav"></audio>

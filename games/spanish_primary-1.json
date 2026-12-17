@@ -43,100 +43,100 @@
     {
       "number": 1,
       "title": "Round 1: Animals",
-      "question": "Nombra un animal en español.",
+      "question": "Name an animal in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "perro", "points": 30, "score": "30" },
-        { "rank": 2, "answer": "gato", "points": 25, "score": "25" },
-        { "rank": 3, "answer": "pájaro", "points": 20, "score": "20" },
-        { "rank": 4, "answer": "pez", "points": 15, "score": "15" },
-        { "rank": 5, "answer": "caballo", "points": 10, "score": "10" }
+        { "rank": 1, "answer": "perro", "english": "dog", "points": 30, "score": "30" },
+        { "rank": 2, "answer": "gato", "english": "cat", "points": 25, "score": "25" },
+        { "rank": 3, "answer": "pájaro", "english": "bird", "points": 20, "score": "20" },
+        { "rank": 4, "answer": "pez", "english": "fish", "points": 15, "score": "15" },
+        { "rank": 5, "answer": "caballo", "english": "horse", "points": 10, "score": "10" }
       ]
     },
     {
       "number": 2,
       "title": "Round 2: Shapes",
-      "question": "Nombra una forma en español.",
+      "question": "Name a shape in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "círculo", "points": 30, "score": "30" },
-        { "rank": 2, "answer": "cuadrado", "points": 25, "score": "25" },
-        { "rank": 3, "answer": "triángulo", "points": 20, "score": "20" },
-        { "rank": 4, "answer": "rectángulo", "points": 15, "score": "15" },
-        { "rank": 5, "answer": "estrella", "points": 10, "score": "10" }
+        { "rank": 1, "answer": "círculo", "english": "circle", "points": 30, "score": "30" },
+        { "rank": 2, "answer": "cuadrado", "english": "square", "points": 25, "score": "25" },
+        { "rank": 3, "answer": "triángulo", "english": "triangle", "points": 20, "score": "20" },
+        { "rank": 4, "answer": "rectángulo", "english": "rectangle", "points": 15, "score": "15" },
+        { "rank": 5, "answer": "estrella", "english": "star", "points": 10, "score": "10" }
       ]
     },
     {
       "number": 3,
       "title": "Round 3: Colors",
-      "question": "Nombra un color común en español.",
+      "question": "Name a common color in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "rojo", "points": 30, "score": "30" },
-        { "rank": 2, "answer": "azul", "points": 25, "score": "25" },
-        { "rank": 3, "answer": "amarillo", "points": 20, "score": "20" },
-        { "rank": 4, "answer": "verde", "points": 15, "score": "15" },
-        { "rank": 5, "answer": "naranja", "points": 10, "score": "10" }
+        { "rank": 1, "answer": "rojo", "english": "red", "points": 30, "score": "30" },
+        { "rank": 2, "answer": "azul", "english": "blue", "points": 25, "score": "25" },
+        { "rank": 3, "answer": "amarillo", "english": "yellow", "points": 20, "score": "20" },
+        { "rank": 4, "answer": "verde", "english": "green", "points": 15, "score": "15" },
+        { "rank": 5, "answer": "naranja", "english": "orange", "points": 10, "score": "10" }
       ]
     },
     {
       "number": 4,
       "title": "Round 4: Numbers 1–20",
-      "question": "Nombra un número del 1 al 20 en español.",
+      "question": "Name a number from 1 to 20 in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "uno (1)", "points": 30, "score": "30" },
-        { "rank": 2, "answer": "cinco (5)", "points": 25, "score": "25" },
-        { "rank": 3, "answer": "diez (10)", "points": 20, "score": "20" },
-        { "rank": 4, "answer": "quince (15)", "points": 15, "score": "15" },
-        { "rank": 5, "answer": "veinte (20)", "points": 10, "score": "10" }
+        { "rank": 1, "answer": "uno (1)", "english": "one", "points": 30, "score": "30" },
+        { "rank": 2, "answer": "cinco (5)", "english": "five", "points": 25, "score": "25" },
+        { "rank": 3, "answer": "diez (10)", "english": "ten", "points": 20, "score": "20" },
+        { "rank": 4, "answer": "quince (15)", "english": "fifteen", "points": 15, "score": "15" },
+        { "rank": 5, "answer": "veinte (20)", "english": "twenty", "points": 10, "score": "10" }
       ]
     },
     {
       "number": 5,
       "title": "Round 5: Community Helpers",
-      "question": "Nombra a una persona que ayuda a la comunidad.",
+      "question": "Name a person who helps the community.",
       "responses": [
         {
           "rank": 1,
-          "answer": "doctor / doctora",
+          "answer": "doctor / doctora", "english": "doctor",
           "points": 30,
           "score": "30"
         },
-        { "rank": 2, "answer": "policía", "points": 25, "score": "25" },
+        { "rank": 2, "answer": "policía", "english": "police officer", "points": 25, "score": "25" },
         {
           "rank": 3,
-          "answer": "maestro / maestra",
+          "answer": "maestro / maestra", "english": "teacher",
           "points": 20,
           "score": "20"
         },
         {
           "rank": 4,
-          "answer": "bombero / bombera",
+          "answer": "bombero / bombera", "english": "firefighter",
           "points": 15,
           "score": "15"
         },
-        { "rank": 5, "answer": "piloto / pilota", "points": 10, "score": "10" }
+        { "rank": 5, "answer": "piloto / pilota", "english": "pilot", "points": 10, "score": "10" }
       ]
     },
     {
       "number": 6,
       "title": "Round 6: Emotions",
-      "question": "Nombra una emoción en español.",
+      "question": "Name an emotion in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "feliz", "points": 30, "score": "30" },
-        { "rank": 2, "answer": "triste", "points": 25, "score": "25" },
+        { "rank": 1, "answer": "feliz", "english": "happy", "points": 30, "score": "30" },
+        { "rank": 2, "answer": "triste", "english": "sad", "points": 25, "score": "25" },
         {
           "rank": 3,
-          "answer": "enojado / enojada",
+          "answer": "enojado / enojada", "english": "angry",
           "points": 20,
           "score": "20"
         },
         {
           "rank": 4,
-          "answer": "asustado / asustada",
+          "answer": "asustado / asustada", "english": "scared",
           "points": 15,
           "score": "15"
         },
         {
           "rank": 5,
-          "answer": "emocionado / emocionada",
+          "answer": "emocionado / emocionada", "english": "excited",
           "points": 10,
           "score": "10"
         }
@@ -145,30 +145,30 @@
     {
       "number": 7,
       "title": "Round 7: Clothing",
-      "question": "Nombra una prenda de ropa en español.",
+      "question": "Name an item of clothing in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "zapatos", "points": 30, "score": "30" },
-        { "rank": 2, "answer": "pantalones", "points": 25, "score": "25" },
-        { "rank": 3, "answer": "falda", "points": 20, "score": "20" },
-        { "rank": 4, "answer": "camisa", "points": 15, "score": "15" },
-        { "rank": 5, "answer": "calcetines", "points": 10, "score": "10" }
+        { "rank": 1, "answer": "zapatos", "english": "shoes", "points": 30, "score": "30" },
+        { "rank": 2, "answer": "pantalones", "english": "pants", "points": 25, "score": "25" },
+        { "rank": 3, "answer": "falda", "english": "skirt", "points": 20, "score": "20" },
+        { "rank": 4, "answer": "camisa", "english": "shirt", "points": 15, "score": "15" },
+        { "rank": 5, "answer": "calcetines", "english": "socks", "points": 10, "score": "10" }
       ]
     },
     {
       "number": 8,
       "title": "Round 8: Fruits",
-      "question": "Nombra una fruta común en español.",
+      "question": "Name a common fruit in Spanish.",
       "responses": [
-        { "rank": 1, "answer": "manzana", "points": 30, "score": "30" },
+        { "rank": 1, "answer": "manzana", "english": "apple", "points": 30, "score": "30" },
         {
           "rank": 2,
-          "answer": "plátano / banana",
+          "answer": "plátano / banana", "english": "banana",
           "points": 25,
           "score": "25"
         },
-        { "rank": 3, "answer": "naranja", "points": 20, "score": "20" },
-        { "rank": 4, "answer": "fresa", "points": 15, "score": "15" },
-        { "rank": 5, "answer": "uva", "points": 10, "score": "10" }
+        { "rank": 3, "answer": "naranja", "english": "orange", "points": 20, "score": "20" },
+        { "rank": 4, "answer": "fresa", "english": "strawberry", "points": 15, "score": "15" },
+        { "rank": 5, "answer": "uva", "english": "grape", "points": 10, "score": "10" }
       ]
     }
   ]

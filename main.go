@@ -37,10 +37,11 @@ type Round struct {
 }
 
 type Response struct {
-	Rank   int
-	Answer string
-	Points int
-	Score  string
+	Rank    int
+	Answer  string
+	English string
+	Points  int
+	Score   string
 }
 
 type Page struct {

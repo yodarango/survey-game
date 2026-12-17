@@ -18,18 +18,20 @@ body {
   font-family: "Roboto Mono", sans-serif;
   background-color: #101820;
   color: #fff;
+  margin: 0;
 }
 
 body::before {
   content:  "";
   /* themes need to define image url */
   background-size: cover;
-  position: absolute;
+  position: fixed;
   top: 0px;
   right: 0px;
   bottom: 0px;
   left: 0px;
   opacity: 0.2;
+  pointer-events: none;
 }
 
 h1 {
@@ -53,46 +55,45 @@ button {
 }
 
 .container {
-  display: flex;
-  position: absolute;
-  flex-direction: column;
-  flex-wrap: nowrap;
+  position: relative;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 730px) 150px;
+  gap: 20px;
+  align-items: start;
   justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.game-content {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  width: 80%;
-  top: 55%;
-  left: 50%;
-  transform: translate(-50%,-50%);
+  min-width: 0;
+  grid-column: 2;
+  grid-row: 1;
 }
 
 .team {
-  position: absolute;
-  width: 150px;
-  top: 12%;
+  min-width: 0;
+  grid-row: 1;
 }
 .team.one {
-  left: -50px;
+  grid-column: 1;
 }
 .team.two {
-  right: -50px;
+  grid-column: 3;
 }
 
 .misses {
-  position: absolute;
-  width: 75px;
-  top: 75px;
-}
-
-.team.one .misses {
-  right: -110px;
-}
-
-.team.two .misses {
-  left: -110px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
 }
 
 .x {
-  width: 75px;
+  width: 40px;
   padding: 8px 0;
   display: none;
 }
@@ -102,7 +103,7 @@ button {
 }
 
 .member {
-  height:  150px;
+  min-height: 150px;
   margin-bottom: 25px;
   cursor: pointer;
 }
@@ -127,6 +128,7 @@ button {
 
 .member .name {
   text-align:  center;
+  overflow-wrap: anywhere;
 }
 
 .question {
@@ -134,6 +136,7 @@ button {
   font-size: 32px;
   text-shadow: 10px -2px 4px #101820;
   max-width: 720px;
+  overflow-wrap: anywhere;
 }
 
 .team-score {
@@ -144,6 +147,7 @@ button {
   padding: 5px;
   margin-bottom: 25px;
   cursor:  pointer;
+  overflow-wrap: anywhere;
 }
 
 .team-score.one {
@@ -155,27 +159,30 @@ button {
 }
 
 .cover {
-  width: 500px;
-  height: 500px;
-  margin: 50px;
+  width: min(500px, 100%);
+  height: auto;
+  margin: 50px 0;
 }
 
 .board {
   position: relative;
   background-color: #101820;
-  width: 720px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 730px;
   border: 5px solid #222;
   border-radius: 15px;
-  padding: 5px 0;
+  padding: 5px 10px 10px;
 }
 
 .card {
   cursor: pointer;
-  display: inline-block;
-  width: 700px;
-  margin: 5px 10px 0px 10px;
-  height: 60px;
-  line-height: 60px;
+  display: grid;
+  position: relative;
+  width: 100%;
+  margin-top: 5px;
+  min-height: 60px;
+  line-height: 1.2;
   text-align: center;
   font-size: 25px;
   text-transform: uppercase;
@@ -190,32 +197,118 @@ button {
   padding: 3px 12px;
 }
 
+.clue {
+  width: 100%;
+  color: white;
+  overflow-wrap: anywhere;
+}
+
 .left {
   float: left;
 }
 
 .answer {
-  float: left;
-  width: 380px;
+  flex: 1;
+  min-width: 0;
   text-align: left;
-  padding-left:  20px;
+  overflow-wrap: anywhere;
 }
 
 .score {
-  width: 280px;
-  float: right;
+  flex: 0 1 auto;
+  min-width: 0;
   text-align: right;
-  padding-right: 20px;
+  overflow-wrap: anywhere;
 }
 
 .front, .back {
   border-radius: 5px;
 }
 
+.front, .back, .card-sizing {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  padding: 10px 20px;
+}
+
+.front, .back {
+  position: absolute;
+  inset: 0;
+}
+
+.front {
+  justify-content: center;
+}
+
+.back, .card-sizing {
+  gap: 20px;
+}
+
+/* The flip plugin positions both faces absolutely; this keeps wrapped answers in the flow. */
+.card-sizing {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+
+.clue-sizing {
+  justify-content: center;
+}
+
 .helpful-buttons {
   text-align: center;
 }
 
+.round-timer {
+  margin: 0 0 40px;
+  padding: 8px 14px;
+  border: 2px solid currentColor;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.round-timer + h1 {
+  margin-top: 0;
+}
+
+.round-timer.expired {
+  border-color: #d00000;
+}
+
 #next {
   appearance:  button;
+}
+
+@media (max-width: 1050px) {
+  .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 20px 15px;
+  }
+
+  .game-content {
+    grid-column: 1 / -1;
+  }
+
+  .team {
+    grid-row: 2;
+    justify-self: center;
+  }
+
+  .team.two {
+    grid-column: 2;
+  }
+
+  .team-score.one, .team-score.two {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: calc(100% - 16px);
+  }
+
+  .card {
+    font-size: 20px;
+  }
 }

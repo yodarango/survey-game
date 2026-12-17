@@ -4,10 +4,33 @@ let teamOneScore = parseInt(localStorage.getItem(teamOne), 10) || 0;
 let teamTwoScore = parseInt(localStorage.getItem(teamTwo), 10) || 0;
 let roundScore = 0;
 let activeTeam;
+let timerInterval;
+let timerRemaining = 30;
+
+function startTimer() {
+  if (!$("#timer").length) return;
+
+  clearInterval(timerInterval);
+  timerRemaining = 30;
+  $("#timer").text(timerRemaining);
+  $(".round-timer").removeClass("expired");
+
+  timerInterval = setInterval(function () {
+    timerRemaining -= 1;
+    $("#timer").text(timerRemaining);
+
+    if (timerRemaining <= 0) {
+      clearInterval(timerInterval);
+      $(".round-timer").addClass("expired");
+    }
+  }, 1000);
+}
+
+$("#timer-start").click(startTimer);
 
 $(document).on("keydown", function (e) {
   console.log(e.key);
-  switch (e.key) {
+  switch (e.key.toLowerCase()) {
     case "ArrowLeft":
       $("#one").trigger("click");
       break;
@@ -21,6 +44,9 @@ $(document).on("keydown", function (e) {
       break;
     case "a":
       $("#points").trigger("click");
+      break;
+    case "s":
+      startTimer();
       break;
     case "p": // p goes to the next player on the active team
       let members = $(`#${activeTeam}`).children(".member");

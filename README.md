@@ -11,7 +11,11 @@ This project was adapted from [a CodePen](https://codepen.io/nicholasjackson827/
 
 ## How to use
 
-Game data is stored in JSON files in the `games` directory. Start the server by passing in the podcast and episode slug for the appropriate game. For example, to load the server with [Go Time's 200th episode](https://gotime.fm/200), execute:
+Game data is stored in JSON files in the `games` directory.
+
+For Spanish games, each response's `english` field is shown on the front of its card; `answer` is revealed on the back. Games without an `english` field show the response rank on the front instead.
+
+Start the server by passing in the podcast and episode slug for the appropriate game. For example, to load the server with [Go Time's 200th episode](https://gotime.fm/200), execute:
 
 ```
 go run main.go gotime 200
@@ -30,6 +34,7 @@ The entire game board can be controlled via the keyboard.
 - →: Make team two active
 - ↑: Make both teams inactive
 - a: (a)ward points to active team
+- s: (s)tart or restart the 30-second round timer
 - p: activate next (p)layer
 - z: go to the next (r)ound
 - e: go back to previous round

@@ -3,6 +3,11 @@ body::before {
   opacity: 0.15;
 }
 
+.cover {
+  width: min(500px, 100%);
+  height: auto;
+}
+
 .team-score {
   border: 3px solid #f4c542;
 }
@@ -43,22 +48,4 @@ body::before {
 .back .answer,
 .back .score {
   color: #101820;
-}
-
-.spanish-cover {
-  display: flex;
-  width: 500px;
-  height: 500px;
-  margin: 50px;
-  align-items: center;
-  justify-content: center;
-  border: 12px solid #f4c542;
-  border-radius: 50%;
-  background: #176b55;
-  color: #fff;
-  font-family: "Sana Sans", sans-serif;
-  font-size: 44px;
-  font-weight: bold;
-  text-align: center;
-  text-shadow: 3px 3px #101820;
 }
